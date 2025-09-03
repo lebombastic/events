@@ -1,0 +1,184 @@
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta name="generator" content="Primo" />
+      <!-- HEAD_svelte-du3lun_START --><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>@import url("https://unpkg.com/@primo-app/primo@1.3.64/reset.css");
+
+#page {
+  font-family: system-ui, sans-serif;
+  color: var(--color);
+  line-height: 1.6; 
+  font-size: 1rem;
+  background: var(--background);
+}
+
+.section-container {
+  max-width: var(--max-width, 1000px);
+  margin: 0 auto;
+  padding: 3rem var(--padding, 1rem); 
+}
+
+.heading {
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 700;
+  margin: 0;
+}
+
+.button {
+  color: white;
+  background: var(--color-accent);
+  border-radius: 5px;
+  padding: 8px 20px;
+  transition: var(--transition);
+}
+
+.button:hover {
+    box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.1);
+  }
+
+.button.inverted {
+    background: transparent; 
+    color: var(--color-accent); 
+    border: 2px solid var(--color-accent);
+  }
+</style><!-- HEAD_svelte-du3lun_END -->
+      <style>.container.svelte-a2wj2b.svelte-a2wj2b{max-width:1600px;margin:0 auto;background:white;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,0.1);overflow:hidden;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif}.header.svelte-a2wj2b.svelte-a2wj2b{background:linear-gradient(135deg, #2c3e50, #34495e);color:white;padding:24px 20px;text-align:center;box-shadow:0 2px 4px rgba(0,0,0,0.1)}.header.svelte-a2wj2b h1.svelte-a2wj2b{font-size:1.8rem;font-weight:600;margin:0}.controls.svelte-a2wj2b.svelte-a2wj2b{padding:20px;background:linear-gradient(135deg, #ecf0f1, #f8f9fa);border-bottom:1px solid #ddd;display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:16px;align-items:end}@media(max-width: 768px){.controls.svelte-a2wj2b.svelte-a2wj2b{grid-template-columns:1fr;padding:16px}}.control-group.svelte-a2wj2b.svelte-a2wj2b{display:flex;flex-direction:column;gap:6px}.control-group.svelte-a2wj2b label.svelte-a2wj2b,.control-group.svelte-a2wj2b span.svelte-a2wj2b{font-weight:600;color:#2c3e50;font-size:0.9rem}input.svelte-a2wj2b.svelte-a2wj2b,select.svelte-a2wj2b.svelte-a2wj2b,button.svelte-a2wj2b.svelte-a2wj2b,textarea.svelte-a2wj2b.svelte-a2wj2b{padding:12px 16px;border:2px solid #e0e6ed;border-radius:8px;font-size:14px;transition:all 0.2s ease;font-family:inherit}input.svelte-a2wj2b.svelte-a2wj2b:focus,select.svelte-a2wj2b.svelte-a2wj2b:focus,textarea.svelte-a2wj2b.svelte-a2wj2b:focus{outline:none;border-color:#3498db;box-shadow:0 0 0 3px rgba(52, 152, 219, 0.1)}textarea.svelte-a2wj2b.svelte-a2wj2b{resize:vertical;min-height:90px;width:100%;line-height:1.4}button.svelte-a2wj2b.svelte-a2wj2b{background:linear-gradient(135deg, #3498db, #2980b9);color:white;cursor:pointer;border:none;font-weight:600;transition:all 0.2s ease;box-shadow:0 2px 4px rgba(52, 152, 219, 0.2)}button.svelte-a2wj2b.svelte-a2wj2b:hover{background:linear-gradient(135deg, #2980b9, #1f618d);transform:translateY(-1px);box-shadow:0 4px 8px rgba(52, 152, 219, 0.3)}.randomize-btn.svelte-a2wj2b.svelte-a2wj2b{background:linear-gradient(135deg, #e67e22, #d35400);box-shadow:0 2px 4px rgba(230, 126, 34, 0.2)}.randomize-btn.svelte-a2wj2b.svelte-a2wj2b:hover{background:linear-gradient(135deg, #d35400, #a04000);box-shadow:0 4px 8px rgba(230, 126, 34, 0.3)}.stats.svelte-a2wj2b.svelte-a2wj2b{padding:20px;background:#f8f9fa;border-bottom:1px solid #ddd;display:grid;grid-template-columns:repeat(auto-fit, minmax(160px, 1fr));gap:16px}@media(max-width: 768px){.stats.svelte-a2wj2b.svelte-a2wj2b{grid-template-columns:repeat(auto-fit, minmax(140px, 1fr));padding:16px;gap:12px}}.stat-card.svelte-a2wj2b.svelte-a2wj2b{background:white;padding:18px 15px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.08);text-align:center;transition:transform 0.2s ease;border:1px solid rgba(0,0,0,0.05)}.stat-card.svelte-a2wj2b.svelte-a2wj2b:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,0.12)}.stat-number.svelte-a2wj2b.svelte-a2wj2b{font-size:1.6rem;font-weight:700;color:#2c3e50;margin-bottom:4px}.stat-label.svelte-a2wj2b.svelte-a2wj2b{color:#7f8c8d;font-size:0.8rem;font-weight:500;line-height:1.2}.table-container.svelte-a2wj2b.svelte-a2wj2b{overflow-x:auto;background:white;border-radius:0 0 8px 8px}table.svelte-a2wj2b.svelte-a2wj2b{width:100%;border-collapse:collapse;font-size:12px;min-width:800px}@media(max-width: 768px){table.svelte-a2wj2b.svelte-a2wj2b{font-size:10px;min-width:1000px}}th.svelte-a2wj2b.svelte-a2wj2b,td.svelte-a2wj2b.svelte-a2wj2b{padding:10px 8px;text-align:left;border:1px solid #e0e6ed;vertical-align:top}@media(max-width: 768px){th.svelte-a2wj2b.svelte-a2wj2b,td.svelte-a2wj2b.svelte-a2wj2b{padding:8px 6px}}th.svelte-a2wj2b.svelte-a2wj2b{background:linear-gradient(135deg, #34495e, #2c3e50);color:white;font-weight:600;position:-webkit-sticky;position:sticky;top:0;z-index:10;font-size:11px;text-transform:uppercase;letter-spacing:0.5px}@media(max-width: 768px){th.svelte-a2wj2b.svelte-a2wj2b{font-size:9px}}.whatsapp-col.svelte-a2wj2b.svelte-a2wj2b{background-color:#f8f9fa;border-left:3px solid #6c757d}.excluded.svelte-a2wj2b.svelte-a2wj2b{background-color:#ffebee;border-left:3px solid #f44336}.member.svelte-a2wj2b.svelte-a2wj2b{background-color:#e8f5e8;border-left:3px solid #4caf50}.volunteer.svelte-a2wj2b.svelte-a2wj2b{background-color:#fff3e0;border-left:3px solid #ff9800}.selected-col.svelte-a2wj2b.svelte-a2wj2b{background-color:#e3f2fd;border-left:3px solid #2196f3}.waitlist-col.svelte-a2wj2b.svelte-a2wj2b{background-color:#fff8e1;border-left:3px solid #ffc107}.goodluck-col.svelte-a2wj2b.svelte-a2wj2b{background-color:#fce4ec;border-left:3px solid #e91e63}.no-show.svelte-a2wj2b.svelte-a2wj2b{background-color:#f3e5f5;border-left:3px solid #9c27b0}tr.svelte-a2wj2b:hover td.svelte-a2wj2b{background-color:rgba(52, 152, 219, 0.08) !important}.status-select.svelte-a2wj2b.svelte-a2wj2b{width:100%;padding:6px 8px;border:1px solid #ddd;font-size:10px;border-radius:4px;margin-bottom:4px}@media(max-width: 768px){.status-select.svelte-a2wj2b.svelte-a2wj2b{font-size:9px}}.move-btn.svelte-a2wj2b.svelte-a2wj2b,.delete-btn.svelte-a2wj2b.svelte-a2wj2b{padding:4px 8px;margin:2px;font-size:9px;border:none;border-radius:4px;cursor:pointer;font-weight:600;transition:all 0.2s ease}.move-btn.svelte-a2wj2b.svelte-a2wj2b{background:linear-gradient(135deg, #9b59b6, #8e44ad);color:white}.move-btn.svelte-a2wj2b.svelte-a2wj2b:hover{background:linear-gradient(135deg, #8e44ad, #7d3c98);transform:translateY(-1px)}.delete-btn.svelte-a2wj2b.svelte-a2wj2b{background:linear-gradient(135deg, #e74c3c, #c0392b);color:white}.delete-btn.svelte-a2wj2b.svelte-a2wj2b:hover{background:linear-gradient(135deg, #c0392b, #a93226);transform:translateY(-1px)}.seat-info.svelte-a2wj2b.svelte-a2wj2b{font-weight:600;color:#2c3e50;background:linear-gradient(135deg, #ecf0f1, #d5dbdb) !important;text-align:center;font-size:11px;border:none !important}@media(max-width: 480px){.container.svelte-a2wj2b.svelte-a2wj2b{margin:10px;border-radius:12px}.header.svelte-a2wj2b.svelte-a2wj2b{padding:20px 16px}.header.svelte-a2wj2b h1.svelte-a2wj2b{font-size:1.5rem}.stat-number.svelte-a2wj2b.svelte-a2wj2b{font-size:1.4rem}.controls.svelte-a2wj2b.svelte-a2wj2b{padding:16px}textarea.svelte-a2wj2b.svelte-a2wj2b{min-height:70px}}</style>
+    </head>
+    <body id="page">
+       
+<div class="section" id="section-0bc98f4f"><section class="container svelte-a2wj2b"><div class="header svelte-a2wj2b"><h1 class="svelte-a2wj2b">Event Registration Tracker</h1></div>
+
+    <div class="controls svelte-a2wj2b"><div class="control-group svelte-a2wj2b"><label for="bulkNames" class="svelte-a2wj2b">Bulk Add from WhatsApp (one name per line):</label>
+   <textarea placeholder="• Person 1 • Person 2 Person 3 ..." aria-label="Bulk add names from WhatsApp list" id="bulkNames" class="svelte-a2wj2b"></textarea></div>
+<div class="control-group svelte-a2wj2b"><span class="svelte-a2wj2b"> </span>
+   <button aria-label="Add all people from bulk input" class="svelte-a2wj2b">Add All</button></div>
+<div class="control-group svelte-a2wj2b"><label for="totalSeats" class="svelte-a2wj2b">Total Event Seats:</label>
+   <input type="number" min="1" max="50" aria-label="Total event seats" id="totalSeats" class="svelte-a2wj2b" value="12"></div>
+<div class="control-group svelte-a2wj2b"><span class="svelte-a2wj2b"> </span>
+   <button class="randomize-btn svelte-a2wj2b" aria-label="Randomly assign seats to eligible people">Randomize Seats</button></div>
+<div class="control-group svelte-a2wj2b"><span class="svelte-a2wj2b"> </span>
+   <button aria-label="Export registration data as CSV file" class="svelte-a2wj2b">Export CSV</button></div></div>
+
+    <div class="stats svelte-a2wj2b"><div class="stat-card svelte-a2wj2b"><div class="stat-number svelte-a2wj2b">0</div>
+            <div class="stat-label svelte-a2wj2b">Total WhatsApp</div></div>
+        <div class="stat-card svelte-a2wj2b"><div class="stat-number svelte-a2wj2b">0</div>
+            <div class="stat-label svelte-a2wj2b">Excluded from Beginning</div></div>
+        <div class="stat-card svelte-a2wj2b"><div class="stat-number svelte-a2wj2b">0</div>
+            <div class="stat-label svelte-a2wj2b">Members</div></div>
+        <div class="stat-card svelte-a2wj2b"><div class="stat-number svelte-a2wj2b">0</div>
+            <div class="stat-label svelte-a2wj2b">Volunteers</div></div>
+        <div class="stat-card svelte-a2wj2b"><div class="stat-number svelte-a2wj2b">0</div>
+            <div class="stat-label svelte-a2wj2b">Selected (12 Seats)</div></div>
+        <div class="stat-card svelte-a2wj2b"><div class="stat-number svelte-a2wj2b">0</div>
+            <div class="stat-label svelte-a2wj2b">Waitlist</div></div>
+        <div class="stat-card svelte-a2wj2b"><div class="stat-number svelte-a2wj2b">0</div>
+            <div class="stat-label svelte-a2wj2b">Good Luck Next Time</div></div>
+        <div class="stat-card svelte-a2wj2b"><div class="stat-number svelte-a2wj2b">0</div>
+            <div class="stat-label svelte-a2wj2b">Did Not Attend</div></div></div>
+
+    <div class="table-container svelte-a2wj2b"><table class="svelte-a2wj2b"><thead><tr><th class="svelte-a2wj2b">From WhatsApp</th>
+                    <th class="svelte-a2wj2b">Excluded from Beginning</th>
+                    <th class="svelte-a2wj2b">Members</th>
+                    <th class="svelte-a2wj2b">Volunteers</th>
+                    <th class="svelte-a2wj2b">Selected (12 Seats)</th>
+                    <th class="svelte-a2wj2b">Waitlist</th>
+                    <th class="svelte-a2wj2b">Good Luck Next Time</th>
+                    <th class="svelte-a2wj2b">People that Registered and Did Not Attend</th>
+                    <th class="svelte-a2wj2b">Actions</th></tr></thead>
+            <tbody><tr class="svelte-a2wj2b">
+                        <td class="whatsapp-col svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="excluded svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="member svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="volunteer svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="selected-col svelte-a2wj2b seat-info">12 Seats - Selected Randomly</td>
+                        
+                        
+                        <td class="waitlist-col svelte-a2wj2b seat-info">Waitlist (0)</td>
+                        
+                        
+                        <td class="goodluck-col svelte-a2wj2b seat-info">Good Luck Next Time (0)</td>
+                        
+                        
+                        <td class="no-show svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="svelte-a2wj2b"></td>
+                    </tr><tr class="svelte-a2wj2b">
+                        <td class="whatsapp-col svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="excluded svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="member svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="volunteer svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="selected-col svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="waitlist-col svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="goodluck-col svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="no-show svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="svelte-a2wj2b"></td>
+                    </tr><tr class="svelte-a2wj2b">
+                        <td class="whatsapp-col svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="excluded svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="member svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="volunteer svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="selected-col svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="waitlist-col svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="goodluck-col svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="no-show svelte-a2wj2b"></td>
+                        
+                        
+                        <td class="svelte-a2wj2b"></td>
+                    </tr></tbody></table></div></section></div> 
+
+      <script type="module">
+      import('/_symbols/b78de8bb-cbe5-44b4-bb7d-404ed9bfe193.js')
+      .then(({default:App}) => {
+        
+            new App({
+              target: document.querySelector('#section-0bc98f4f'),
+              hydrate: true,
+              props: {}
+            })
+          
+      })
+      .catch(e => console.error(e))
+    </script>
+    </body>
+  </html>
+  
